@@ -1,0 +1,15 @@
+<h3>Lista de Frutas</h3>
+
+<ul>
+  @for (fruta of frutas; track fruta.id) {
+    <li>
+      {{ fruta.nome }}
+
+      <button (click)="remover(fruta.id)">
+        Consumir
+      </button>
+    </li>
+  } @empty {
+    <li>Nenhuma fruta disponível.</li>
+  }
+</ul>
